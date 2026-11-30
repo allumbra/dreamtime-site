@@ -22,12 +22,12 @@
 <main>
   <header>
     <h1>Privacy Policy — Tridice</h1>
-    <p class="meta">Effective November 17, 2026 · Android app <code>com.dreamtime.tridice</code></p>
+    <p class="meta">Effective November 29, 2026 · Android and iOS app <code>com.dreamtime.tridice</code></p>
   </header>
   <p>Tridice is a game by Dreamtime LLC ("Dreamtime," "we," or "us"). This policy
-    describes the information the Tridice app for Android uses, its online
-    features, Google Play purchases and Google's advertising services. Before an
-    iOS version is released, we will update this policy to cover it.</p>
+    describes the information the Tridice app for Android and iOS (iPhone and iPad)
+    uses, its online features, Google Play purchases and Google's advertising
+    services.</p>
   <p><strong>In short:</strong> you don't need an account or a name to play. We
     collect only what the game's features need. Your name and scores appear on the
     public leaderboards only if you join them, and your country only if you choose
@@ -45,11 +45,13 @@
   <h2 id="account">Your game account</h2>
   <p>So the daily challenge, your tokens and your purchases work, the game signs in
     to a game account on Microsoft PlayFab without asking you for any personal
-    details. It signs in with your device's Android ID. On current Android
-    versions this value is specific to apps from Dreamtime on your device, and it
-    stays the same if you reinstall Tridice, so your purchases and tokens come back
-    with your account. It is not your advertising ID, and we don't use it for
-    advertising.</p>
+    details. On Android it signs in with your device's Android ID. On current
+    Android versions this value is specific to apps from Dreamtime on your device,
+    and it stays the same if you reinstall Tridice, so your purchases and tokens
+    come back with your account. On iOS it signs in with the identifier for vendor,
+    which iOS gives only to apps from Dreamtime on your device and resets when you
+    remove the last of them. Neither is your advertising ID, and we don't use them
+    for advertising.</p>
   <p>PlayFab stores, for this account: the identifier above, your token balance and
     the tokens you have bought, the products you own and, only if you join the
     leaderboards, your display name and scores.
@@ -80,11 +82,12 @@
     Other players' countries are never shown unless they chose to show them.</p>
 
   <h2 id="purchases">Purchases</h2>
-  <p>Google Play processes purchases. The game receives the product and a purchase
+  <p>On Android, Google Play processes purchases. The game receives the product and a purchase
     token from Google Play and sends it to PlayFab, which checks it with Google and
     records what you own, so honest purchases are delivered and can be restored. We
     never receive your payment-card or bank details. Google's purchase records are
-    covered by Google's policies, and deleting game data does not issue a refund.</p>
+    covered by Google's policies, and deleting game data does not issue a refund. The iOS app offers no purchases;
+    if that changes, we will update this policy first.</p>
 
   <h2 id="ads">Rewarded ads</h2>
   <p>Tridice uses Google AdMob for rewarded ads that you choose to watch for tokens.
@@ -94,12 +97,15 @@
     content rated for general audiences. Non-personalized ads are chosen from
     context, such as the app and your general location, not from a profile of your
     interests. The Android app does not request the advertising ID permission, so
-    Google's advertising SDK cannot read your advertising ID through it. Because no
-    ad is personalized, the game does not show an ad consent form.</p>
+    Google's advertising SDK cannot read your advertising ID through it. The iOS app
+    never asks for permission to track you, so iOS does not give your advertising
+    identifier (IDFA) to the app or to Google. Because no ad is personalized, the
+    game does not show an ad consent form.</p>
   <p>Even for these ads, Google's advertising SDK can collect your IP address
     (which indicates a general location), information about your device and the
     app, interactions with ads, diagnostics, and identifiers that are not the
-    advertising ID, such as Android's app set ID. Google uses this to deliver and
+    advertising ID, such as Android's app set ID or, on iOS, the identifier for
+    vendor. Google uses this to deliver and
     measure ads, limit how often an ad is shown and prevent fraud. See
     <a href="https://policies.google.com/technologies/partner-sites">how Google uses
     information from apps that use its services</a>.</p>
