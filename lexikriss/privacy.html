@@ -42,7 +42,9 @@
   <h2 id="device">Information on your device</h2>
   <p>Your saved games, settings, statistics, the words you have found and your
     choice about online play are stored on your device. Removing the app may remove
-    these files, subject to your device's backup settings. It does not delete records
+    these files, subject to your device's backup settings. In versions that count
+    <a href="#repeat">repeat starts</a>, the game also stores a yes/no note that it has had
+    an online account. Removing the app does not delete records
     held online (see <a href="#deletion">Deletion</a>).</p>
 
   <h2 id="online">Online play (your choice)</h2>
@@ -76,6 +78,23 @@
     this, it asks PlayFab for a download link and then downloads the file. These
     requests include your game account identifier and are logged by our service
     providers.</p>
+
+  <h2 id="repeat">Counting repeat starts</h2>
+  <p>A new account gets free starting tokens, including one made after an earlier
+    account was deleted. To learn how often that happens, versions of Lexikriss that
+    count it keep a yes/no note on your device saying that it has had an online
+    account. The note holds no identifier or account details, and deleting your
+    account does not remove it. If a new account is later created on a device with
+    the note, the game tells our server once, while online play is on, that this new
+    account is a repeat start. Nothing about the earlier account is sent with it.</p>
+  <p>Our server adds one to a total for that week and marks the new account as
+    counted, so it is counted only once. That mark is deleted with the account. The
+    weekly totals are numbers only, with no account or device in them, so they remain
+    after an account is deleted. We use them to decide how starting tokens should
+    work. They don't change your tokens or how you are treated.</p>
+  <p>The note is never uploaded as such. Removing the app or clearing its data
+    removes it, although restoring a device backup (for example from iCloud) may
+    bring it back.</p>
 
   <h2 id="ads">Rewarded ads</h2>
   <p>Lexikriss can offer rewarded ads from Google AdMob that you choose to watch for
@@ -133,7 +152,8 @@
     <strong>Delete my online account</strong> and confirm. This permanently deletes
     your guest game account on our game server and the data on it, including your
     token balance (tokens you bought too) and your daily bonus streak. It can't be
-    undone. Puzzles saved on your device stay. Online play turns off; if you turn it
+    undone. Puzzles saved on your device stay, and so does the yes/no note used to
+    count <a href="#repeat">repeat starts</a>. Online play turns off; if you turn it
     on again, you start a new guest account with the usual starting tokens.</p>
   <p>To find the account, the game signs in to it even if online play is off, so
     PlayFab receives the same identifier and your IP address. This does not create an
@@ -175,7 +195,8 @@
     consent for online play (which you can withdraw at any time under Privacy on the
     main menu), to provide the online game you asked for (the game account, tokens
     and daily puzzle), and for our legitimate interests in keeping the game secure,
-    preventing fraud and funding it with non-personalized ads. You can complain to
+    preventing fraud, counting how often accounts are started again and funding it with
+    non-personalized ads. You can complain to
     your local data protection authority. We answer requests within one month.</p>
   <p><strong>California and other US states.</strong> Under the California Consumer
     Privacy Act (as amended by the CPRA) and similar state laws, you can ask to know
