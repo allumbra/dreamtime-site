@@ -23,7 +23,7 @@
 <main>
   <header>
     <h1>Privacy Policy — Lexikriss</h1>
-    <p class="meta">Effective December 5, 2026 · Android and iOS apps</p>
+    <p class="meta">Effective December 9, 2026 · Android and iOS apps</p>
   </header>
   <p>Lexikriss is a word game by Dreamtime LLC ("Dreamtime," "we," or "us"). It was
     previously called Lexicriss and, before that, RogueWords; this policy covers
@@ -49,8 +49,9 @@
 
   <h2 id="online">Online play (your choice)</h2>
   <p>The first time you open Lexikriss, it asks <strong>Play online?</strong> before
-    anything is sent. Online play gets each day's puzzle, word definitions and
-    your tokens from our game server. If you choose <strong>Not now</strong>, the
+    anything is sent. Online play gets each day's puzzle and
+    your tokens from our game server, and, in versions without the
+    <a href="#dictionary">dictionary in the app</a>, word definitions. If you choose <strong>Not now</strong>, the
     game sends nothing to our game server; you can still finish a puzzle already
     saved on your device, but you can't start a new daily puzzle. You can change your
     choice at any time under <strong>Privacy</strong> on the main menu. Turning online
@@ -73,11 +74,13 @@
     duplicate grants or abuse. When the app signs in, PlayFab receives your IP
     address and may record an approximate location (such as your country) derived
     from it, as part of operating its service. We don't use that location.</p>
-  <p>The game downloads its dictionary, which has the word definitions, from our
-    servers on Microsoft Azure. To do
-    this, it asks PlayFab for a download link and then downloads the file. These
-    requests include your game account identifier and are logged by our service
-    providers.</p>
+  <p id="dictionary">Some versions of Lexikriss, including newer Android versions,
+    carry the dictionary, which has the word definitions, inside the app and do not
+    request it from our servers. Other versions download it from our servers on
+    Microsoft Azure when online play is on, and so does a version that carries it if
+    it can't unpack its copy (for example, when storage is full). To download it, the
+    game asks PlayFab for a download link and then downloads the file. These requests
+    include your game account identifier and are logged by our service providers.</p>
 
   <h2 id="repeat">Counting repeat starts</h2>
   <p>A new account gets free starting tokens, including one made after an earlier
@@ -129,7 +132,7 @@
 
   <h2 id="providers">Service providers and sharing</h2>
   <p>Microsoft PlayFab hosts the game accounts and Microsoft Azure hosts the
-    dictionary. Google provides advertising. If you download Lexikriss from Google Play or
+    dictionary download. Google provides advertising. If you download Lexikriss from Google Play or
     the App Store, Google or Apple also process information under their own
     policies. These providers process information to run these features and may do
     so outside your country. Their own policies describe their processing:</p>
