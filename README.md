@@ -25,11 +25,19 @@ The homepage reuses the traced lettering and hill clipping paths from `../dreamt
 ## Game pages, What's new and contact
 Each game has a page (`<game>/index.html`) with a **Talk to us** section (`#contact`) and a What's new list: `minersweeper/news/` and `patida/news/`. Shared styles for these live in `assets/site.css`.
 
-**You asked, we changed.** When a change came from player feedback, start its line with the tag, and keep it to what changed, never who asked:
+**You asked, we changed.** No page shows or explains the You asked pill until a What's new entry earns it (the owner, 2026-12-20: a site that explains a pill it never shows promises something it doesn't deliver). Mark an entry only when a real player message asked for that change, and keep the line to what changed, never who asked:
 
 ```html
 <li><span class="asked">You asked</span> Hints stay on the move you picked.</li>
 ```
+
+The first such entry also brings the explanation back, in the same change:
+
+- That game's `news/index.html`, inside `.news-intro`, after the intro paragraph: `<p class="legend">Changes that came from your feedback are marked <span class="asked">You asked</span>.</p>`
+- That game's page, at the end of `#contact`: `<p class="legend">When your feedback changes the game, we say so: look for <span class="asked">You asked</span> in <a class="text-link" href="news/">What's new</a>.</p>`
+- `index.html`, at the end of the Talk to us paragraph: `When your feedback changes a game, we say so in its What's new, marked <span class="asked">You asked</span>.`
+
+The `.asked` and `.legend` styles stay in `assets/site.css` for this.
 
 Use the same "You asked:" wording in the store release notes for that build. The Community advisor in the dreamtime repo (`community/README.md`) decides which changes get the tag.
 
