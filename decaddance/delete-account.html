@@ -108,8 +108,14 @@
     Google Play purchase/refund records and your Google account are not deleted
     by deleting Decaddance data. Use Google's own controls for Google-managed
     data and transactions.</p>
-  <p>The automatic sign-in check restores existing accounts only. Explicitly
-    signing in again after a deletion can create new account records.
+  <p>After an in-app deletion, the game keeps a note on that device, so its automatic
+    sign-in check does not create another account there. Explicitly signing in again
+    can create new account records. Uninstalling the game or clearing its data
+    removes the note: if you then install and open the game on Android while signed
+    in to Google Play Games, it creates a new, empty account without asking. The same
+    can happen on another Android device where you have not played before. This
+    happens only while the device is signed in to Google Play Games, which you control in
+    Android's Settings → Google → All services → Play Games → Sign in account.
     Deleting a Google Play Games profile or game data through Google does not
     by itself delete the app's separate PlayFab account.</p>
   <footer><a href="privacy.html">Decaddance Privacy Policy</a> ·
